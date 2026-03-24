@@ -1,46 +1,32 @@
 from PyQt5 import QtWidgets, uic
-import sys
-import os
-
-sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
 from clases.Integracion_Numerica import Integracion_Numerica
 
+DECIMALES = 5
 
-class Load_Integracion(QtWidgets.QDialog):
+class VentanaIntegracion(QtWidgets.QDialog):
     def __init__(self):
         super().__init__()
+        uic.loadUi("gui/interfazprograma2.ui", self)
+        self._conectarBotones()
+        self.show()
 
-       
-        uic.loadUi(
-            os.path.join(os.path.dirname(__file__), '..', 'gui', 'interfazprograma2.ui'),
-            self
-        )
+    def _conectarBotones(self):
+        self.pushButton.clicked.connect(self._calcular)
 
-        self.modelo = Integracion_Numerica()
+    def _obtenerEntradas(self):
+        valorX = float(self.lineEdit.text())
+        gradosLibertad = int(self.lineEdit_2.text())
+        return valorX, gradosLibertad
 
-        
-        self.pushButton.clicked.connect(self.calcular)
+    def _calcular(self):
+        valorX, gradosLibertad = self._obtenerEntradas()
 
-    def calcular(self):
-        try:
-            x   = float(self.lineEdit.text())
-            dof = int(self.lineEdit_2.text())
+        ejercicio = Integracion_Numerica(valorX, gradosLibertad)
+        ejercicio.calcular()
 
-            self.modelo.leerDatos(x, dof)
-            self.modelo.realizarCalculo()
-            self.modelo.mostrarResultado()
+        self._mostrarResultado(ejercicio.p)
 
-            res = self.modelo.obtenerResultados()
-
-           
-            self.lineEdit_3.setText(f"{res['p']:.5f}")
-
-        except ValueError:
-            QtWidgets.QMessageBox.warning(self, "Error", "Ingresa valores numéricos válidos.")
+    def _mostrarResultado(self, resultado: float):
+        self.lineEdit_3.setText(str(round(resultado, DECIMALES)))
 
 
-if __name__ == "__main__":
-    app = QtWidgets.QApplication(sys.argv)
-    ventana = Load_Integracion()
-    ventana.show()
-    sys.exit(app.exec_())
