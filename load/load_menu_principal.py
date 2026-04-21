@@ -1,6 +1,9 @@
 from PyQt5 import QtWidgets, uic
-from load.load_integracion      import VentanaIntegracion
-from load.load_regresion_lineal import VentanaRegresion
+from load.load_integracion        import VentanaIntegracion
+from load.load_regresion_lineal   import VentanaRegresion
+from load.load_integracioninversa import VentanaIntegracionInversa
+from load.load_programa4          import VentanaPrograma4          
+
 
 class VentanaMenuPrincipal(QtWidgets.QMainWindow):
     def __init__(self):
@@ -11,9 +14,17 @@ class VentanaMenuPrincipal(QtWidgets.QMainWindow):
 
         self.actionRegresion_Lineal.triggered.connect(self.abrirRegresion)
         self.actionIntegracion_Numerica.triggered.connect(self.abrirIntegracion)
+        self.actionINTEGRACION_INVERSA.triggered.connect(self.abrirIntegracionInversa)
+        self.actionPROGRAMA_4.triggered.connect(self.abrirPrograma4)           
 
     def abrirIntegracion(self):
         self.ventana = VentanaIntegracion()
 
     def abrirRegresion(self):
         self.ventana = VentanaRegresion()
+
+    def abrirIntegracionInversa(self):
+        self.ventana = VentanaIntegracionInversa()
+
+    def abrirPrograma4(self):                                                  
+        self.ventana = VentanaPrograma4()

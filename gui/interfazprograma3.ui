@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Dialog</class>
+ <widget class="QDialog" name="Dialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>400</width>
+    <height>300</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Dialog</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;ui version=&quot;4.0&quot;&gt;
+ &lt;widget name=&quot;__qt_fake_top_level&quot;&gt;
+  &lt;widget class=&quot;QWidget&quot; name=&quot;layoutWidget&quot;&gt;
+   &lt;property name=&quot;geometry&quot;&gt;
+    &lt;rect&gt;
+     &lt;x&gt;70&lt;/x&gt;
+     &lt;y&gt;20&lt;/y&gt;
+     &lt;width&gt;186&lt;/width&gt;
+     &lt;height&gt;170&lt;/height&gt;
+    &lt;/rect&gt;
+   &lt;/property&gt;
+   &lt;layout class=&quot;QFormLayout&quot; name=&quot;formLayout_4&quot;&gt;
+    &lt;item row=&quot;0&quot; column=&quot;0&quot;&gt;
+     &lt;layout class=&quot;QFormLayout&quot; name=&quot;formLayout&quot;&gt;
+      &lt;item row=&quot;0&quot; column=&quot;0&quot;&gt;
+       &lt;widget class=&quot;QLabel&quot; name=&quot;label&quot;&gt;
+        &lt;property name=&quot;styleSheet&quot;&gt;
+         &lt;string notr=&quot;true&quot;&gt;QLabel {
+    font-weight: bold;
+}&lt;/string&gt;
+        &lt;/property&gt;
+        &lt;property name=&quot;text&quot;&gt;
+         &lt;string&gt;x=&lt;/string&gt;
+        &lt;/property&gt;
+       &lt;/widget&gt;
+      &lt;/item&gt;
+      &lt;item row=&quot;0&quot; column=&quot;1&quot;&gt;
+       &lt;widget class=&quot;QLineEdit&quot; name=&quot;lineEdit&quot;/&gt;
+      &lt;/item&gt;
+     &lt;/layout&gt;
+    &lt;/item&gt;
+    &lt;item row=&quot;1&quot; column=&quot;0&quot;&gt;
+     &lt;layout class=&quot;QFormLayout&quot; name=&quot;formLayout_2&quot;&gt;
+      &lt;item row=&quot;0&quot; column=&quot;0&quot;&gt;
+       &lt;widget class=&quot;QLabel&quot; name=&quot;label_2&quot;&gt;
+        &lt;property name=&quot;styleSheet&quot;&gt;
+         &lt;string notr=&quot;true&quot;&gt;QLabel {
+    font-weight: bold;
+}&lt;/string&gt;
+        &lt;/property&gt;
+        &lt;property name=&quot;text&quot;&gt;
+         &lt;string&gt;dof=&lt;/string&gt;
+        &lt;/property&gt;
+       &lt;/widget&gt;
+      &lt;/item&gt;
+      &lt;item row=&quot;0&quot; column=&quot;1&quot;&gt;
+       &lt;widget class=&quot;QLineEdit&quot; name=&quot;lineEdit_2&quot;/&gt;
+      &lt;/item&gt;
+     &lt;/layout&gt;
+    &lt;/item&gt;
+    &lt;item row=&quot;2&quot; column=&quot;0&quot;&gt;
+     &lt;widget class=&quot;QPushButton&quot; name=&quot;pushButton&quot;&gt;
+      &lt;property name=&quot;styleSheet&quot;&gt;
+       &lt;string notr=&quot;true&quot;&gt;QLabel {
+    font-weight: bold;
+}&lt;/string&gt;
+      &lt;/property&gt;
+      &lt;property name=&quot;text&quot;&gt;
+       &lt;string&gt;CALCULAR&lt;/string&gt;
+      &lt;/property&gt;
+     &lt;/widget&gt;
+    &lt;/item&gt;
+    &lt;item row=&quot;3&quot; column=&quot;0&quot;&gt;
+     &lt;layout class=&quot;QFormLayout&quot; name=&quot;formLayout_3&quot;&gt;
+      &lt;item row=&quot;0&quot; column=&quot;0&quot;&gt;
+       &lt;widget class=&quot;QLabel&quot; name=&quot;label_3&quot;&gt;
+        &lt;property name=&quot;styleSheet&quot;&gt;
+         &lt;string notr=&quot;true&quot;&gt;QLabel {
+    font-weight: bold;
+}&lt;/string&gt;
+        &lt;/property&gt;
+        &lt;property name=&quot;text&quot;&gt;
+         &lt;string&gt;p=&lt;/string&gt;
+        &lt;/property&gt;
+       &lt;/widget&gt;
+      &lt;/item&gt;
+      &lt;item row=&quot;0&quot; column=&quot;1&quot;&gt;
+       &lt;widget class=&quot;QLineEdit&quot; name=&quot;lineEdit_3&quot;/&gt;
+      &lt;/item&gt;
+     &lt;/layout&gt;
+    &lt;/item&gt;
+   &lt;/layout&gt;
+  &lt;/widget&gt;
+ &lt;/widget&gt;
+ &lt;resources/&gt;
+&lt;/ui&gt;
+</string>
+  </property>
+  <widget class="QWidget" name="layoutWidget">
+   <property name="geometry">
+    <rect>
+     <x>100</x>
+     <y>20</y>
+     <width>186</width>
+     <height>170</height>
+    </rect>
+   </property>
+   <layout class="QFormLayout" name="formLayout_4">
+    <item row="0" column="0">
+     <layout class="QFormLayout" name="formLayout">
+      <item row="0" column="0">
+       <widget class="QLabel" name="label">
+        <property name="styleSheet">
+         <string notr="true">QLabel {
+    font-weight: bold;
+}</string>
+        </property>
+        <property name="text">
+         <string>P=</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="lineEdit"/>
+      </item>
+     </layout>
+    </item>
+    <item row="1" column="0">
+     <layout class="QFormLayout" name="formLayout_2">
+      <item row="0" column="0">
+       <widget class="QLabel" name="label_2">
+        <property name="styleSheet">
+         <string notr="true">QLabel {
+    font-weight: bold;
+}</string>
+        </property>
+        <property name="text">
+         <string>dof=</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="lineEdit_2"/>
+      </item>
+     </layout>
+    </item>
+    <item row="2" column="0">
+     <widget class="QPushButton" name="pushButton">
+      <property name="styleSheet">
+       <string notr="true">QLabel {
+    font-weight: bold;
+}</string>
+      </property>
+      <property name="text">
+       <string>CALCULAR</string>
+      </property>
+     </widget>
+    </item>
+    <item row="3" column="0">
+     <layout class="QFormLayout" name="formLayout_3">
+      <item row="0" column="0">
+       <widget class="QLabel" name="label_3">
+        <property name="styleSheet">
+         <string notr="true">QLabel {
+    font-weight: bold;
+}</string>
+        </property>
+        <property name="text">
+         <string>X=</string>
+        </property>
+       </widget>
+      </item>
+      <item row="0" column="1">
+       <widget class="QLineEdit" name="lineEdit_3"/>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

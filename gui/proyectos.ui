@@ -6,12 +6,50 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>800</width>
-    <height>600</height>
+    <width>778</width>
+    <height>608</height>
    </rect>
   </property>
   <property name="windowTitle">
    <string>MainWindow</string>
+  </property>
+  <property name="styleSheet">
+   <string notr="true">QDialog{
+    background-color:#f5f6fa;
+    font-family: Segoe UI;
+    font-size:10pt;
+}
+
+QGroupBox{
+    border:1px solid #c7c7c7;
+    border-radius:6px;
+    margin-top:10px;
+    font-weight:bold;
+}
+
+QGroupBox::title{
+    subcontrol-origin: margin;
+    left:10px;
+    padding:0 5px 0 5px;
+}
+
+QPushButton{
+    background-color:#2d89ef;
+    color:white;
+    border:none;
+    border-radius:5px;
+    height:35px;
+}
+
+QPushButton:hover{
+    background-color:#1b6fd1;
+}
+
+QLineEdit{
+    border:1px solid #c7c7c7;
+    border-radius:4px;
+    padding:4px;
+}</string>
   </property>
   <widget class="QWidget" name="centralwidget"/>
   <widget class="QStatusBar" name="statusbar"/>
@@ -20,7 +58,7 @@
     <rect>
      <x>0</x>
      <y>0</y>
-     <width>800</width>
+     <width>778</width>
      <height>21</height>
     </rect>
    </property>
@@ -28,9 +66,18 @@
     <property name="title">
      <string>Proyectos</string>
     </property>
+    <widget class="QMenu" name="menuTercer_Parcial_2">
+     <property name="title">
+      <string>Tercer Parcial</string>
+     </property>
+     <addaction name="actionINTEGRACION_INVERSA"/>
+     <addaction name="actionPROGRAMA_4"/>
+    </widget>
     <addaction name="separator"/>
     <addaction name="actionRegresion_Lineal"/>
     <addaction name="actionIntegracion_Numerica"/>
+    <addaction name="separator"/>
+    <addaction name="menuTercer_Parcial_2"/>
    </widget>
    <addaction name="menuProyectos"/>
   </widget>
@@ -42,6 +89,26 @@
   <action name="actionIntegracion_Numerica">
    <property name="text">
     <string>Integracion Numerica</string>
+   </property>
+  </action>
+  <action name="actionCalculo_de_X">
+   <property name="text">
+    <string>Calculo de X</string>
+   </property>
+  </action>
+  <action name="actionCalculo_de_X_2">
+   <property name="text">
+    <string>Calculo de X</string>
+   </property>
+  </action>
+  <action name="actionINTEGRACION_INVERSA">
+   <property name="text">
+    <string>INTEGRACION INVERSA</string>
+   </property>
+  </action>
+  <action name="actionPROGRAMA_4">
+   <property name="text">
+    <string>PROGRAMA 4</string>
    </property>
   </action>
  </widget>
