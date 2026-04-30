@@ -73,11 +73,20 @@ QLineEdit{
      <addaction name="actionINTEGRACION_INVERSA"/>
      <addaction name="actionPROGRAMA_4"/>
     </widget>
+    <widget class="QMenu" name="menufinal">
+     <property name="title">
+      <string>final</string>
+     </property>
+     <addaction name="actionlagrangenewton"/>
+     <addaction name="actiontiroparabolico"/>
+    </widget>
     <addaction name="separator"/>
     <addaction name="actionRegresion_Lineal"/>
     <addaction name="actionIntegracion_Numerica"/>
     <addaction name="separator"/>
     <addaction name="menuTercer_Parcial_2"/>
+    <addaction name="separator"/>
+    <addaction name="menufinal"/>
    </widget>
    <addaction name="menuProyectos"/>
   </widget>
@@ -109,6 +118,16 @@ QLineEdit{
   <action name="actionPROGRAMA_4">
    <property name="text">
     <string>PROGRAMA 4</string>
+   </property>
+  </action>
+  <action name="actionlagrangenewton">
+   <property name="text">
+    <string>lagrangenewton</string>
+   </property>
+  </action>
+  <action name="actiontiroparabolico">
+   <property name="text">
+    <string>tiroparabolico</string>
    </property>
   </action>
  </widget>
